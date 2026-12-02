@@ -8,4 +8,3 @@ venv/
 .streamlit/secrets.toml
 .DS_Store
 Thumbs.db
-beautifulsoup4
