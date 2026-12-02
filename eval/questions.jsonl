@@ -1,0 +1,48 @@
+{"id": "wfh_apply", "question": "How do I apply for work from home?", "pages": [15, 16], "facts": ["flexible work arrangement form", "chief human resources officer", "written copy"], "type": "procedure"}
+{"id": "work_hours", "question": "What are the normal work hours on the Manhattan campuses?", "pages": [15], "facts": ["9:00", "5:30", "2:30"], "type": "fact"}
+{"id": "compressed_week", "question": "What is a compressed work week?", "pages": [16], "facts": ["fewer than five days|four days"], "type": "fact"}
+{"id": "telecommute_costs", "question": "Who pays for the office equipment if I telecommute?", "pages": [16], "facts": ["employee|you", "expenses"], "type": "fact"}
+{"id": "reduced_time", "question": "Can I voluntarily reduce my working hours?", "pages": [16], "facts": ["approval", "department head"], "type": "fact"}
+{"id": "vacation_days", "question": "How many vacation days do full-time employees get per year?", "pages": [22], "facts": ["20 days|4 weeks|twenty days|four weeks"], "type": "fact"}
+{"id": "vacation_start", "question": "When can a new employee start using their vacation time?", "pages": [22], "facts": ["six months|6 months"], "type": "fact"}
+{"id": "vacation_carryover", "question": "How much vacation can I carry over into the next year?", "pages": [22], "facts": ["10 days|2 weeks|ten days|two weeks"], "type": "fact"}
+{"id": "vacation_payout", "question": "Will I be paid for unused vacation when I leave the university?", "pages": [22, 40], "facts": ["10 days|2 weeks|ten days|two weeks", "notice"], "type": "fact"}
+{"id": "sick_accrual", "question": "How many sick days do full-time employees earn?", "pages": [24], "facts": ["one day per month|1 day per month|one day a month|one sick day per month|one day each month"], "type": "fact"}
+{"id": "sick_max", "question": "What is the maximum number of sick days I can accumulate?", "pages": [24], "facts": ["\\b130\\b"], "type": "fact"}
+{"id": "sick_payout", "question": "Are unused sick days paid out when I leave?", "pages": [24], "facts": ["not paid|are not paid|no\\b"], "type": "fact"}
+{"id": "bereavement_parent", "question": "How much paid leave do I get if my parent dies?", "pages": [25], "facts": ["five days|5 days|five \\(5\\) days"], "type": "fact"}
+{"id": "bereavement_uncle", "question": "How much paid leave do I get if my uncle dies?", "pages": [25], "facts": ["one day|1 day"], "type": "fact"}
+{"id": "childbirth_staff", "question": "How long is paid pregnancy and childbirth leave for full-time staff?", "pages": [25], "facts": ["8 weeks|eight weeks", "one year|1 year|at least a year"], "type": "fact"}
+{"id": "jury_duty", "question": "Am I paid while I serve on jury duty?", "pages": [25], "facts": ["paid|normal"], "type": "fact"}
+{"id": "vote", "question": "How much paid time off do I get to vote?", "pages": [25, 26], "facts": ["two hours|2 hours"], "type": "fact"}
+{"id": "fmla_weeks", "question": "How many weeks of FMLA leave can an eligible employee take?", "pages": [26, 28], "facts": ["12 weeks|12 workweeks|twelve weeks|12 work weeks"], "type": "fact"}
+{"id": "fmla_eligibility", "question": "Who is eligible for FMLA leave?", "pages": [26], "facts": ["12 months|twelve months|one year", "1,250|1250"], "type": "fact"}
+{"id": "fmla_notice", "question": "How much advance notice do I need to give before FMLA leave?", "pages": [29], "facts": ["30 days|thirty"], "type": "fact"}
+{"id": "fmla_contact", "question": "Who should I contact to apply for FMLA leave?", "pages": [31], "facts": ["benefits office", "592-4339|592-4338"], "type": "fact"}
+{"id": "medical_leave", "question": "How long can an unpaid medical or disability leave last?", "pages": [31], "facts": ["six months|6 months"], "type": "fact"}
+{"id": "personal_leave", "question": "How long can a personal leave of absence last, and who approves it?", "pages": [31], "facts": ["six months|6 months", "department head|dean|chief human resources officer"], "type": "fact"}
+{"id": "parental_eligibility", "question": "How many years of service do I need for the 12-month parental leave for a new child?", "pages": [32], "facts": ["three years|3 years"], "type": "fact"}
+{"id": "gifts", "question": "What is the limit on gifts I can accept from vendors?", "pages": [34], "facts": ["\\$\\s?25"], "type": "fact"}
+{"id": "second_job", "question": "Can I take a second job outside the university?", "pages": [37], "facts": ["supervisor", "writing|written|approv"], "type": "fact"}
+{"id": "pay_schedule", "question": "How often are salaried employees paid?", "pages": [38], "facts": ["semi-monthly|twice a month|semimonthly"], "type": "fact"}
+{"id": "overtime", "question": "Do non-exempt employees need approval before working overtime?", "pages": [38], "facts": ["supervisor", "approv"], "type": "fact"}
+{"id": "benefits_list", "question": "What benefits does the university offer?", "pages": [39], "facts": ["health", "dental", "retirement"], "type": "fact"}
+{"id": "resign_notice", "question": "How much notice should I give when I resign?", "pages": [40], "facts": ["two-week|two weeks|2 weeks|two week"], "type": "fact"}
+{"id": "final_paycheck", "question": "What do I need to do to receive my final paycheck?", "pages": [41], "facts": ["return", "property"], "type": "fact"}
+{"id": "disability_accommodation", "question": "How do I request a disability accommodation?", "pages": [13], "facts": ["disability accommodations form", "chief human resources officer"], "type": "procedure"}
+{"id": "report_harassment", "question": "Who can I report harassment to?", "pages": [9, 11], "facts": ["supervisor", "title ix|chief human resources officer"], "type": "procedure"}
+{"id": "hotline", "question": "What is the phone number of the compliance hotline?", "pages": [11, 19, 20, 44], "facts": ["447-5052"], "type": "fact"}
+{"id": "temp_schedule", "question": "How do I request a temporary change to my work schedule?", "pages": [23], "facts": ["supervisor", "written|two \\(2\\) business days|two business days|request form"], "type": "procedure"}
+{"id": "late_absent", "question": "What should I do if I am going to be late or absent?", "pages": [22], "facts": ["supervisor", "one hour|1 hour"], "type": "procedure"}
+{"id": "smoking", "question": "Where am I allowed to smoke on campus?", "pages": [18], "facts": ["security|designated"], "type": "fact"}
+{"id": "id_card", "question": "What does my university ID card give me access to?", "pages": [21], "facts": ["buildings", "library"], "type": "fact"}
+{"id": "benefits_end", "question": "What happens to my health benefits when I leave the university?", "pages": [41], "facts": ["last day", "cobra"], "type": "fact"}
+{"id": "injury", "question": "What should I do if I am injured on the job?", "pages": [18], "facts": ["security office", "supervisor"], "type": "procedure"}
+{"id": "hr_phone", "question": "What is the phone number for the Human Resources department?", "pages": [10, 18, 44], "facts": ["592-4335|592-4333|590-4335"], "type": "conflict"}
+{"id": "helpdesk_phone", "question": "What is the phone number for the IT help desk?", "pages": [20, 44], "facts": ["592-4357|960-5294"], "type": "conflict"}
+{"id": "na_remote_days", "question": "How many remote days per week am I allowed?", "pages": [], "facts": [], "type": "unanswerable"}
+{"id": "na_parking_amount", "question": "What is the monthly parking reimbursement amount?", "pages": [], "facts": [], "type": "unanswerable"}
+{"id": "na_401k", "question": "What percentage does the university match in the retirement plan?", "pages": [], "facts": [], "type": "unanswerable"}
+{"id": "na_pets", "question": "Can I bring my dog to the office?", "pages": [], "facts": [], "type": "unanswerable"}
+{"id": "na_per_diem", "question": "What is the meal per diem for business travel?", "pages": [], "facts": [], "type": "unanswerable"}
+{"id": "na_bonus", "question": "How are annual bonuses calculated?", "pages": [], "facts": [], "type": "unanswerable"}

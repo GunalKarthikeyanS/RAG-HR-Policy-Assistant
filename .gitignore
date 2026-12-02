@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.index/
+*.pdf
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+beautifulsoup4
