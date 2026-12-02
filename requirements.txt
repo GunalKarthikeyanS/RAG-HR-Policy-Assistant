@@ -7,3 +7,7 @@ pypdf
 numpy
 pydantic
 streamlit
+fastapi
+uvicorn
+requests
+beautifulsoup4
